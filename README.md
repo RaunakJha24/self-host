@@ -39,7 +39,7 @@
 * [Prometheus](https://prometheus.io/)
 
 ## Smart Home
-* [Home Assistant]https://www.home-assistant.io/)
+* [Home Assistant](https://www.home-assistant.io/)
 * [OpenHAB](https://www.openhab.org/)
 
 ## Networking & Privacy
